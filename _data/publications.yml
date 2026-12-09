@@ -54,12 +54,15 @@
   main_link: https://arxiv.org/abs/2603.15553
   links:
     arXiv: https://arxiv.org/abs/2603.15553
+    openreview: https://openreview.net/forum?id=iLR53jV2Bg
+    poster: https://neurips.cc/media/PosterPDFs/NeurIPS%202026/150397.png?t=1796682468.764258
+    github: https://github.com/scottclowe/bootleg
   thumbnail: /img/publications/Lowe2026_Bootleg.png
   summary: "Bootleg is a self-supervised image pretraining method that predicts a teacher network's multiple hidden layers at once, capturing features across abstraction levels and beating comparable baselines on classification and segmentation."
   highlighted: 1
   bibtex: |
     @article{Lowe2026_Bootleg,
-        title = {Self-Distillation of Hidden Layers for Self-Supervised Representation Learning},
+        title = {Self-Distillation of Hidden Layers for Masked Self-Supervised Representation Learning},
         author = {Scott C. Lowe and Anthony Fuller and Sageev Oore and Evan Shelhamer and Graham W. Taylor},
         year = {2026},
         eprint = {2603.15553},
